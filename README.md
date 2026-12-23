@@ -1,18 +1,18 @@
 # Chenkai Bao (鲍辰恺) — Personal Homepage
 
-Personal academic homepage for **Chenkai Bao (OrionChan2004)**, built with Jekyll and based on the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
+Personal academic homepage for **Chenkai Bao (ckbao)**, built with Jekyll and based on the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
 
 ## Deployment to GitHub Pages
 
-1. Create a public repository on GitHub named **`orionkyle.github.io`** under your account `OrionChan2004`.
+1. Create a public repository on GitHub named **`ckbao.github.io`** under your account `ckbao`.
 2. Push this local repository to GitHub:
    ```bash
-   git remote add origin https://github.com/orionkyle/orionkyle.github.io.git
+   git remote add origin https://github.com/ckbao/ckbao.github.io.git
    git branch -M main
    git push -u origin main
    ```
 3. In the repository's **Settings → Pages**, select **Deploy from a branch** → branch **`main`** → folder **`/ (root)`**, then save.
-4. Your homepage will be live at **`https://orionkyle.github.io`** within 1–2 minutes.
+4. Your homepage will be live at **`https://ckbao.github.io`** within 1–2 minutes.
 
 ## Where to Edit Content
 
